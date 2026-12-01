@@ -267,6 +267,12 @@ toolbar .toolbarbutton-1 {
     padding: 0 !important;
 }
 
+.urlbar-page-action {
+    width: 22px !important;
+    height: 22px !important;
+    padding: 3px !important;
+}
+
 toolbar .toolbaritem-combined-buttons {
     margin-inline: 0 !important;
 }
@@ -274,16 +280,6 @@ toolbar .toolbaritem-combined-buttons {
 #urlbar-zoom-button {
     margin: 0 !important;
     padding: 3px !important;
-}
-
-#reader-mode-button {
-    width: 22px !important;
-    height: 22px !important;
-    padding: 0 !important;
-}
-
-#reader-mode-button-icon {
-    margin: 3px !important;
 }
 
 /*  Panels  */
