@@ -151,6 +151,10 @@ toolbar .toolbarbutton-1 {
 
 /*  Notifications  */
 
+#notifications-toolbar {
+    min-width: 0 !important;
+}
+
 #tab-notification-deck {
     order: 2 !important;
     width: 100% !important;
