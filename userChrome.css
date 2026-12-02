@@ -248,16 +248,6 @@ toolbar .toolbarbutton-1 {
     padding-block: 0 !important;
 }
 
-#urlbar,
-#searchbar {
-    min-height: 22px !important;
-}
-
-#urlbar-background,
-#searchbar {
-    border: none !important;
-}
-
 #urlbar-input {
     padding-left: 3px !important;
 }
@@ -567,11 +557,6 @@ toolbar .toolbarbutton-1:not([disabled]):hover > :is(.toolbarbutton-icon, .toolb
     }
 }
 
-#urlbar-background,
-#searchbar {
-    background-color: var(--background-colour) !important;
-}
-
 #urlbar-zoom-button {
     border-radius: 4px !important;
     background-color: var(--background-colour-dark) !important;
@@ -585,15 +570,6 @@ toolbar .toolbarbutton-1:not([disabled]):hover > :is(.toolbarbutton-icon, .toolb
 #downloads-indicator-finish-image,
 #downloads-button[attention="success"] #downloads-indicator-icon {
     fill: var(--blue-colour) !important;
-}
-
-.urlbar-input,
-.searchbar-textbox {
-    color: var(--foreground-colour) !important; /* not an override */
-}
-
-.urlbar-input-container, #searchbar {
-    border-radius: 0 !important;
 }
 
 #reader-mode-button[readeractive] .urlbar-icon {
