@@ -561,6 +561,10 @@ toolbar .toolbarbutton-1:not([disabled]):hover > :is(.toolbarbutton-icon, .toolb
     }
 }
 
+.urlbar-page-action {
+    border-radius: 4px !important;
+}
+
 #urlbar-zoom-button {
     border-radius: 4px !important;
     background-color: var(--background-colour-dark) !important;
