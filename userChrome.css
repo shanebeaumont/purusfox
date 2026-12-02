@@ -701,7 +701,9 @@ panel toolbarseparator {
 /*    MISCELLANEOUS    */
 /***********************/
 
-button {
+button,
+.urlbar-page-action,
+.unified-extensions-item-action-button {
     cursor: pointer !important;
 }
 
