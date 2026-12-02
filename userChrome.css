@@ -182,8 +182,8 @@ toolbar .toolbarbutton-1 {
 }
 
 .text-container {
-    padding-block: 0 !important;
     gap: 3px !important;
+    padding-block: 0 !important;
 }
 
 .icon-container {
@@ -527,9 +527,9 @@ toolbar .toolbarbutton-1:not([disabled]):hover > :is(.toolbarbutton-icon, .toolb
     }
 
     &:is([selected], [multiselected]) {
+        background-color: var(--background-colour-selection) !important;
         box-shadow: none !important;
         outline: none !important;
-        background-color: var(--background-colour-selection) !important;
     }
 }
 
@@ -566,9 +566,9 @@ toolbar .toolbarbutton-1:not([disabled]):hover > :is(.toolbarbutton-icon, .toolb
 }
 
 #urlbar-zoom-button {
-    border-radius: 4px !important;
     background-color: var(--background-colour-dark) !important;
     color: var(--foreground-colour) !important;
+    border-radius: 4px !important;
 }
 
 #downloads-indicator-progress-inner {
